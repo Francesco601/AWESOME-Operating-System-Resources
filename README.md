@@ -97,6 +97,7 @@
 * [lyre](https://github.com/lyre-os/lyre) - x86 kernel and distribution powered by mlibc, GNU userland tools, and other common *nix software.
 * [Mako](https://github.com/AjayMT/mako) - Hobby OS for x86 from scratch, written in C
 * [MaslOS](https://github.com/marceldobehere/MaslOS) - A 64 bit GUI multitasking Hobby OS written mostly from scratch in C++ and a bit of C/ASM.
+* [MEILIS OS](https://github.com/var7en/MEILIS) - Experimental open-source OS for extending the life of older phones, targeting ARMv7 with 512 MiB of RAM; currently boots in QEMU.
 * [MenuetOS](http://www.menuetos.net/) - Hobby OS supporting 32 and 64 bit, written in Assembly language
 * [MeetixOS](https://github.com/MarcoCicognani/MeetixOS) - A hobby OS written in modern C++20 which aims to be Unix-like.
 * [mOS](https://github.com/MQuy/mos) - A hobby operating system developed from scratch
